@@ -1,0 +1,28 @@
+:root {
+    /* COLORS */
+    --Blue-950: rgb(45, 49, 77);
+    --Green-500: rgb(50, 210, 93);
+    --Cyan-400: rgb(44, 182, 216);
+    --Gray-600: rgb(150, 152, 166);
+    --Gray-100: rgb(243, 244, 246);
+    --Gray-50: rgb(250, 250, 250);
+    --White: rgb(255, 255, 255);
+
+    --btn-cta: linear-gradient(49deg, rgba(44, 182, 216, 1) 0%, rgba(50, 210, 93, 1) 100%);
+    --btn-cta-hover: linear-gradient(208deg, rgba(131, 226, 167, 1) 0%, rgba(128, 212, 228, 1) 100%);
+
+    /* FONT SIZE */
+    --fs-13: 1.3rem;
+    --fs-16: 1.6rem;
+    --fs-18: 1.8rem;
+
+    /* FONT FAM */
+    --fam-public-sans: "Public Sans", sans-serif;
+
+
+    /* FONT WEIGHTS */
+    --Weights-300: 300;
+    --Weights-400: 400;
+    --Weights-700: 700;
+
+}
